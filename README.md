@@ -30,8 +30,8 @@ Overall score: **4.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 6/26 approved changesets -- score normalized to 2
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (2/10) — Found 6/26 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,400 · **Forks**: 333 · **Open issues**: 1,337 · **Contributors**: 94
+- **Stars**: 6,401 · **Forks**: 333 · **Open issues**: 1,337 · **Contributors**: 94
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 360d | 2025-12-06 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last720d | 2024-12-11 | 0 | 4 | 11 | 7 | 29 | 30 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-04 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-06 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 360d | 2025-12-08 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last720d | 2024-12-13 | 0 | 4 | 11 | 7 | 28 | 30 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for elvish lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:26:41Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:03:19Z._
