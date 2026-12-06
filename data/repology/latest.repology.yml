@@ -1,42 +1,12 @@
-- repo: nix_stable_24_05
+- repo: chromebrew
   srcname: elvish
-  visiblename: elvish
-  version: 0.20.1
-  origversion: null
-  status: outdated
-  summary: A friendly and expressive command shell
-  maintainers:
-    - torres.anderson.85@protonmail.com
-  licenses:
-    - BSD-2-Clause
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.19.2
-  origversion: 0.19.2-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: elvish
-  binnames:
-    - elvish
   visiblename: elvish
   version: 0.21.0
-  origversion: 0.21.0-2
+  origversion: null
   status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - misc
+  summary: Friendly and expressive shell
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_3_20
   subrepo: community
   srcname: elvish
@@ -102,17 +72,19 @@
     - wanghao03@loongson.cn
   licenses:
     - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: alpine_3_25
+  subrepo: community
   srcname: elvish
   binname: elvish
   visiblename: elvish
   version: 0.21.0
-  origversion: 0.21.0-1
+  origversion: 0.21.0-r18
   status: newest
-  summary: Versatile interactive shell & powerful scripting language in one
+  summary: Friendly and expressive Unix shell
+  maintainers:
+    - wanghao03@loongson.cn
   licenses:
-    - BSD
+    - BSD-2-Clause
 - repo: alpine_edge
   subrepo: community
   srcname: elvish
@@ -185,15 +157,6 @@
   origversion: null
   status: newest
   summary: Powerful scripting language & versatile interactive shell
-- repo: chromebrew
-  srcname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: Friendly and expressive shell
-  licenses:
-    - BSD-2-Clause
 - repo: debian_11
   subrepo: bullseye/main
   srcname: elvish
@@ -306,22 +269,6 @@
     - zhsj@debian.org
   categories:
     - misc
-- repo: fedora_39
-  subrepo: updates
-  srcname: elvish
-  binnames:
-    - elvish
-    - elvish-debuginfo
-    - elvish-debugsource
-  visiblename: elvish
-  version: 0.20.1
-  origversion: 0.20.1-2.fc39
-  status: outdated
-  summary: Powerful scripting language & Versatile interactive shell
-  licenses:
-    - EPL-1.0 AND BSD-2-Clause AND BSD-3-Clause
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: elvish
@@ -439,7 +386,7 @@
   binname: elvish
   visiblename: shells/elvish
   version: 0.21.0
-  origversion: 0.21.0_25
+  origversion: 0.21.0_26
   status: newest
   summary: Elvish = Expressive Programming Language + Versatile Interactive Shell
   maintainers:
@@ -478,20 +425,6 @@
     - CC-BY-SA-4.0
   categories:
     - app-shells
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.15.0
-  origversion: 0.15.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - shells
 - repo: gentoo_ovl_guru
   srcname: app-shells/elvish
   visiblename: app-shells/elvish
@@ -640,20 +573,6 @@
     - CC-BY-SA-4.0
   categories:
     - app-shells
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: 0.21.0-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - shells
 - repo: macports
   srcname: shells/elvish
   binname: elvish
@@ -690,6 +609,28 @@
   summary: Versatile interactive shell & powerful scripting language in one
   licenses:
     - BSD
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: elvish
+  binname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-1
+  status: newest
+  summary: Versatile interactive shell & powerful scripting language in one
+  licenses:
+    - BSD
+- repo: nix_stable_24_05
+  srcname: elvish
+  visiblename: elvish
+  version: 0.20.1
+  origversion: null
+  status: outdated
+  summary: A friendly and expressive command shell
+  maintainers:
+    - torres.anderson.85@protonmail.com
+  licenses:
+    - BSD-2-Clause
 - repo: nix_stable_24_11
   srcname: elvish
   visiblename: elvish
@@ -734,6 +675,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-2-Clause
+- repo: nix_stable_26_11
+  srcname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Friendly and expressive command shell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-2-Clause
 - repo: nix_unstable
   srcname: elvish
   visiblename: elvish
@@ -757,17 +709,6 @@
     - ports@openbsd.org
   categories:
     - shells
-- repo: parabola
-  subrepo: extra
-  srcname: elvish
-  binname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: 0.21.0-1
-  status: newest
-  summary: Versatile interactive shell & powerful scripting language in one
-  licenses:
-    - BSD
 - repo: pardus_21
   subrepo: main
   srcname: elvish
@@ -783,7 +724,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: elvish
   binnames:
     - elvish
@@ -797,7 +738,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: elvish
   binnames:
     - elvish
@@ -846,6 +787,62 @@
     - mj@mjturner.net
   categories:
     - shells
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.15.0
+  origversion: 0.15.0-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - shells
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - shells
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.19.2
+  origversion: 0.19.2-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: elvish
@@ -930,20 +927,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble-updates/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.20.1
-  origversion: 0.20.1-1ubuntu0.24.04.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: elvish
   binnames:
@@ -951,6 +934,20 @@
   visiblename: elvish
   version: 0.20.1
   origversion: 0.20.1-1build1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - zhsj@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.20.1
+  origversion: 0.20.1-1ubuntu0.24.04.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -1103,20 +1100,20 @@
   summary: programming language and shell
   licenses:
     - 2-clause BSD License
-- repo: pureos_amber
-  subrepo: amber/main
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
   srcname: elvish
   binnames:
     - elvish
   visiblename: elvish
-  version: "0.12"
-  origversion: 0.12+ds1-2
+  version: "0.13"
+  origversion: 0.13+ds1-2ubuntu0.1
   status: outdated
   maintainers:
-    - team+pkg-go@tracker.debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - zhsj@debian.org
   categories:
-    - shells
+    - universe/misc
   vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
@@ -1144,21 +1141,6 @@
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: "0.13"
-  origversion: 0.13+ds1-2ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
     - zhsj@debian.org
   categories:
     - universe/misc
