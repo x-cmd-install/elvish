@@ -1,10 +1,99 @@
-- repo: chromebrew
+- repo: homebrew
+  srcname: elvish
+  visiblename: elvish
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Friendly and expressive shell
+- repo: wakemeops
+  subrepo: terminal
+  binname: elvish
+  visiblename: elvish
+  version: 0.20.0
+  origversion: 0.20.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: elvish
+  visiblename: elvish
+  version: 0.19.2
+  origversion: 0.19.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: elvish
+  visiblename: elvish
+  version: 0.19.1
+  origversion: 0.19.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: elvish
+  visiblename: elvish
+  version: 0.18.0
+  origversion: 0.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q111520563
+  visiblename: Elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: programming language and shell
+  licenses:
+    - 2-clause BSD License
+- repo: kali_rolling
+  subrepo: main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - misc
+- repo: wakemeops
+  subrepo: terminal
+  binname: elvish
+  visiblename: elvish
+  version: 0.20.1
+  origversion: 0.20.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.19.2
+  origversion: 0.19.2-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - misc
+- repo: aerynos
   srcname: elvish
   visiblename: elvish
   version: 0.21.0
   origversion: null
   status: newest
-  summary: Friendly and expressive shell
+  summary: Powerful scripting language and versatile interactive shell
   licenses:
     - BSD-2-Clause
 - repo: alpine_3_20
@@ -157,6 +246,15 @@
   origversion: null
   status: newest
   summary: Powerful scripting language & versatile interactive shell
+- repo: chromebrew
+  srcname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Friendly and expressive shell
+  licenses:
+    - BSD-2-Clause
 - repo: debian_11
   subrepo: bullseye/main
   srcname: elvish
@@ -165,20 +263,6 @@
   visiblename: elvish
   version: 0.15.0
   origversion: 0.15.0-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - misc
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.19.2
-  origversion: 0.19.2-1
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
@@ -393,6 +477,22 @@
     - vendion@gmail.com
   categories:
     - shells
+- repo: liguros_develop
+  srcname: app-shells/elvish
+  visiblename: app-shells/elvish
+  version: 0.19.2
+  origversion: null
+  status: legacy
+  summary: Expressive programming language and a versatile interactive shell
+  maintainers:
+    - freijon@kagimail.com
+  licenses:
+    - BSD-2
+    - BSD
+    - EPL-1.0
+    - CC-BY-SA-4.0
+  categories:
+    - app-shells
 - repo: gentoo_ovl_guru
   srcname: app-shells/elvish
   visiblename: app-shells/elvish
@@ -456,27 +556,6 @@
   origversion: null
   status: newest
   summary: Friendly and expressive shell
-- repo: homebrew
-  srcname: elvish
-  visiblename: elvish
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Friendly and expressive shell
-- repo: kali_rolling
-  subrepo: main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: 0.21.0-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: app-shells/elvish
   visiblename: app-shells/elvish
@@ -529,22 +608,6 @@
   srcname: app-shells/elvish
   visiblename: app-shells/elvish
   version: 0.20.1
-  origversion: null
-  status: legacy
-  summary: Expressive programming language and a versatile interactive shell
-  maintainers:
-    - freijon@kagimail.com
-  licenses:
-    - BSD-2
-    - BSD
-    - EPL-1.0
-    - CC-BY-SA-4.0
-  categories:
-    - app-shells
-- repo: liguros_develop
-  srcname: app-shells/elvish
-  visiblename: app-shells/elvish
-  version: 0.19.2
   origversion: null
   status: legacy
   summary: Expressive programming language and a versatile interactive shell
@@ -927,20 +990,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.20.1
-  origversion: 0.20.1-1build1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: elvish
   binnames:
@@ -948,6 +997,20 @@
   visiblename: elvish
   version: 0.20.1
   origversion: 0.20.1-1ubuntu0.24.04.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - zhsj@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.20.1
+  origversion: 0.20.1-1build1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -1046,75 +1109,6 @@
   status: newest
   maintainers:
     - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: elvish
-  visiblename: elvish
-  version: 0.20.1
-  origversion: 0.20.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: elvish
-  visiblename: elvish
-  version: 0.20.0
-  origversion: 0.20.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: elvish
-  visiblename: elvish
-  version: 0.19.2
-  origversion: 0.19.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: elvish
-  visiblename: elvish
-  version: 0.19.1
-  origversion: 0.19.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: elvish
-  visiblename: elvish
-  version: 0.18.0
-  origversion: 0.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q111520563
-  visiblename: Elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: programming language and shell
-  licenses:
-    - 2-clause BSD License
-- repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: "0.13"
-  origversion: 0.13+ds1-2ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: elvish
@@ -1127,6 +1121,21 @@
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - i@zhsj.me
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: "0.13"
+  origversion: 0.13+ds1-2ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - zhsj@debian.org
   categories:
     - universe/misc
   vulnerable: true
