@@ -24,6 +24,16 @@ Total: **64,616** lines of code across **713** files in the top 5 languages.
 | Svg | 935 | 62 | 7 | 11 |
 | Css | 690 | 219 | 143 | 8 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.3 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 6/26 approved changesets -- score normalized to 2
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/elves/elvish>
@@ -37,7 +47,7 @@ Total: **64,616** lines of code across **713** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,405 · **Forks**: 333 · **Open issues**: 1,338 · **Contributors**: 94
+- **Stars**: 6,406 · **Forks**: 333 · **Open issues**: 1,338 · **Contributors**: 94
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **64,616** lines of code across **713** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 1 | 0 | 2 | 0 |
-| 360d | 2025-12-27 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last720d | 2025-01-01 | 0 | 1 | 10 | 6 | 24 | 21 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 360d | 2025-12-28 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last720d | 2025-01-02 | 0 | 1 | 10 | 6 | 24 | 21 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for elvish lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:49:08Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:00:30Z._
