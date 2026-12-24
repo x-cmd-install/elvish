@@ -43,13 +43,13 @@
   "body": "https://elv.sh/blog/0.21.0-release-notes.html",
   "reactions": {
     "url": "https://api.github.com/repos/elves/elvish/releases/170200497/reactions",
-    "total_count": 15,
+    "total_count": 16,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 10,
+    "heart": 11,
     "rocket": 5,
     "eyes": 0
   }
