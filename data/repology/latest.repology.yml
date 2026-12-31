@@ -1,3 +1,68 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - misc
+- repo: nix_stable_25_11
+  srcname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Friendly and expressive command shell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-2-Clause
+- repo: stalix_dev
+  srcname: bin/elvish
+  binname: bin/elvish
+  visiblename: bin/elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: 0.21.0-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - zhsj@debian.org
+  categories:
+    - universe/misc
+- repo: gnuguix
+  srcname: elvish
+  binname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Expressive programming language and interactive shell
+- repo: homebrew
+  srcname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Friendly and expressive shell
 - repo: aerynos
   srcname: elvish
   visiblename: elvish
@@ -294,6 +359,13 @@
     - EPL-1.0 AND BSD-2-Clause AND BSD-3-Clause
   categories:
     - Unspecified
+- repo: homebrew
+  srcname: elvish
+  visiblename: elvish
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Friendly and expressive shell
 - repo: fedora_41
   subrepo: release
   srcname: elvish
@@ -374,17 +446,6 @@
     - BSD-2-Clause AND BSD-3-Clause AND CC-BY-SA-4.0 AND EPL-1.0 AND MIT
   categories:
     - Unspecified
-- repo: nix_unstable
-  srcname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: Friendly and expressive command shell
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-2-Clause
 - repo: fedora_rawhide
   subrepo: development
   srcname: elvish
@@ -461,42 +522,6 @@
     - CC-BY-SA-4.0
   categories:
     - app-shells
-- repo: gnuguix
-  srcname: elvish
-  binname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: Expressive programming language and interactive shell
-- repo: homebrew
-  srcname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: Friendly and expressive shell
-- repo: homebrew
-  srcname: elvish
-  visiblename: elvish
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Friendly and expressive shell
-- repo: kali_rolling
-  subrepo: main
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: 0.21.0-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - zhsj@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: app-shells/elvish
   visiblename: app-shells/elvish
@@ -673,17 +698,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - BSD-2-Clause
-- repo: nix_stable_25_11
-  srcname: elvish
-  visiblename: elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  summary: Friendly and expressive command shell
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-2-Clause
 - repo: nix_stable_26_05
   srcname: elvish
   visiblename: elvish
@@ -696,6 +710,17 @@
   licenses:
     - BSD-2-Clause
 - repo: nix_stable_26_11
+  srcname: elvish
+  visiblename: elvish
+  version: 0.21.0
+  origversion: null
+  status: newest
+  summary: Friendly and expressive command shell
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-2-Clause
+- repo: nix_unstable
   srcname: elvish
   visiblename: elvish
   version: 0.21.0
@@ -733,7 +758,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: elvish
   binnames:
     - elvish
@@ -747,7 +772,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: elvish
   binnames:
     - elvish
@@ -886,17 +911,6 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
-- repo: stalix_dev
-  srcname: bin/elvish
-  binname: bin/elvish
-  visiblename: bin/elvish
-  version: 0.21.0
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: termux
   srcname: elvish
   binname: elvish
@@ -907,20 +921,6 @@
   summary: A friendly and expressive Unix shell
   maintainers:
     - termux@github
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: 0.17.0
-  origversion: 0.17.0-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - zhsj@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: elvish
@@ -935,14 +935,14 @@
     - zhsj@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_24_04
-  subrepo: noble-updates/universe
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/universe
   srcname: elvish
   binnames:
     - elvish
   visiblename: elvish
-  version: 0.20.1
-  origversion: 0.20.1-1ubuntu0.24.04.3
+  version: 0.17.0
+  origversion: 0.17.0-1ubuntu0.1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -963,17 +963,17 @@
     - zhsj@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
+- repo: ubuntu_24_04
+  subrepo: noble-updates/universe
   srcname: elvish
   binnames:
     - elvish
   visiblename: elvish
-  version: 0.21.0
-  origversion: 0.21.0-2
-  status: newest
+  version: 0.20.1
+  origversion: 0.20.1-1ubuntu0.24.04.3
+  status: outdated
   maintainers:
-    - team+pkg-go@tracker.debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - zhsj@debian.org
   categories:
     - universe/misc
@@ -1113,21 +1113,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: elvish
-  binnames:
-    - elvish
-  visiblename: elvish
-  version: "0.13"
-  origversion: 0.13+ds1-2ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - zhsj@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
 - repo: ubuntu_18_04
   subrepo: bionic/universe
   srcname: elvish
@@ -1140,6 +1125,21 @@
   maintainers:
     - pkg-go-maintainers@lists.alioth.debian.org
     - i@zhsj.me
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
+  srcname: elvish
+  binnames:
+    - elvish
+  visiblename: elvish
+  version: "0.13"
+  origversion: 0.13+ds1-2ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - zhsj@debian.org
   categories:
     - universe/misc
   vulnerable: true
